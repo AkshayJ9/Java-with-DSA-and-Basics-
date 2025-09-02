@@ -1,0 +1,119 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        
+        {
+            "name": "Java",
+            "type": "java",
+            "request": "launch",
+            "stopOnEntry": true,
+            "jdkPath": "${env:JAVA_HOME}/bin",
+            "cwd": "${fileDirname}",
+            "startupClass": "${fileBasenameNoExtension}",
+            "classpath": [
+                ".",
+                "${fileDirname}"
+            ]
+        },
+        {
+            "name": "Java Console App",
+            "type": "java",
+            "request": "launch",
+            "stopOnEntry": true,
+            "jdkPath": "${env:JAVA_HOME}/bin",
+            "cwd": "${fileDirname}",
+            "startupClass": "${fileBasenameNoExtension}",
+            "classpath": [
+                ".",
+                "${fileDirname}"
+            ],
+            "externalConsole": true
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Eight",
+            "request": "launch",
+            "mainClass": "Eight",
+            "projectName": "Basics of Java_37fd0724"
+        },
+        {
+            "type": "java",
+            "name": "Eleven",
+            "request": "launch",
+            "mainClass": "Eleven",
+            "projectName": "Basics of Java_37fd0724"
+        },
+        {
+            "type": "java",
+            "name": "Five",
+            "request": "launch",
+            "mainClass": "Five",
+            "projectName": "Basics of Java_37fd0724"
+        },
+        {
+            "type": "java",
+            "name": "Four",
+            "request": "launch",
+            "mainClass": "Four",
+            "projectName": "Basics of Java_37fd0724"
+        },
+        {
+            "type": "java",
+            "name": "Nine",
+            "request": "launch",
+            "mainClass": "Nine",
+            "projectName": "Basics of Java_37fd0724"
+        },
+        {
+            "type": "java",
+            "name": "Seven",
+            "request": "launch",
+            "mainClass": "Seven",
+            "projectName": "Basics of Java_37fd0724"
+        },
+        {
+            "type": "java",
+            "name": "Six",
+            "request": "launch",
+            "mainClass": "Six",
+            "projectName": "Basics of Java_37fd0724"
+        },
+        {
+            "type": "java",
+            "name": "Ten",
+            "request": "launch",
+            "mainClass": "Ten",
+            "projectName": "Basics of Java_37fd0724"
+        },
+        {
+            "type": "java",
+            "name": "Three",
+            "request": "launch",
+            "mainClass": "Three",
+            "projectName": "Basics of Java_37fd0724"
+        },
+        {
+            "type": "java",
+            "name": "Two",
+            "request": "launch",
+            "mainClass": "Two",
+            "projectName": "Basics of Java_37fd0724"
+        },
+        {
+            "type": "java",
+            "name": "one",
+            "request": "launch",
+            "mainClass": "one",
+            "projectName": "Basics of Java_37fd0724"
+        }
+    ]
+}
